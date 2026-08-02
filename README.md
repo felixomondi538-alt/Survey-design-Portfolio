@@ -2,7 +2,7 @@
 
 **Felix Omondi Otieno** — [LinkedIn](https://www.linkedin.com/in/felix-omondi-9682813b1) · felixomondi538@gmail.com · Kisumu, Kenya
 
-Two sample survey designs in **XLSForm** format — the spreadsheet-based standard used by ODK Collect, KoboToolbox, and SurveyCTO to build digital data collection forms. Both forms are modeled on the type of fieldwork I've done professionally (health facility auditing, disability needs assessment) and both have been validated against the actual XLSForm specification, not just formatted to look correct.
+Two sample survey designs in **XLSForm** format the spreadsheet-based standard used by ODK Collect, KoboToolbox, and SurveyCTO to build digital data collection forms. Both forms are modeled on the type of fieldwork I've done professionally (health facility auditing, disability needs assessment) and both have been validated against the actual XLSForm specification, not just formatted to look correct.
 
 ## Forms included
 
